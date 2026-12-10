@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-main: HiraKakuPro-W3, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "MS P ゴシック", verdana, sans-serif;
+
+    --primary-color: #000000;
+    --secondary-color: #ffffff;
+    --accent-color: rgb(236, 236, 181);
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--primary-color);
+}
+
+header {
+    padding-inline: clamp(0.75rem, 3vw, 2rem);
+    background: linear-gradient(to bottom, #f8da59, #fff);
+}
+
+.site-logo {
+    padding-block: 1rem 0.75rem;
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+    list-style-type: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.2s;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.9rem;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.nav-item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    border-right: 1px solid #cccccc;
+}
+
+.ja-text{
+    font-weight: bold;
+}
+
+.nav-translation {
+    display: block;
+    font-size: 0.7rem;
+}
+
+/* Dropdown Links */
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--secondary-color);
+    list-style: none;
+    min-width: 180px;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    z-index: 100;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: var(--primary-color);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus-visible {
+    background-color: #c8c8c8;
+}
+
+.navbar :focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: -2px;
+}
+
+.nav-link:focus-visible,
+#hamburger:focus-visible {
+    background-color: #fff3b0;
+}
+
+.nav-btn {
+    display: inline-grid;
+    margin-right: 0.5rem;
+    place-items: center;
+    flex-shrink: 0;
+    min-height: 24px;
+    min-width: 24px;
+    
+    color: var(--primary-color);
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.navbar [hidden] {
+    display: none;
+}
+    
+#hamburger {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    align-self: flex-end;
+    padding: 0.5rem 0.75rem;
+    font: inherit;
+}
+
+#hamburger[hidden] {
+    display: none;
+}
+
+@media (max-width: 40rem) {
+    .navbar,
+    .nav-list {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .navbar {
+        padding-block: 0.5rem;
+        padding-inline: 0;
+    }
+
+    .nav-item {
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        flex: 1;
+        border-right: 0;
+        text-align: left;
+        padding-inline-start: 0;
+    }
+
+    .dropdown-menu {
+        position: static;
+        flex: 0 0 100%;
+        min-width: 0;
+        box-shadow: none;
+    }
+}
+
+@media (hover: hover) {
+    .nav-link:hover,
+    #hamburger:hover {
+        background-color: #cccccc;
+    }
+}

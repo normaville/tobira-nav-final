@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tobira</title>
+
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+<header>
+    <div class="logo"><a href="index.html"><img src="images/logo (1).png" alt="初級日本語とびら, Tobira Website" /></a></div>
+
+    <nav class="navbar" aria-label="Main">
+        <!-- Hamburger button -->
+        <button type="button" id="hamburger" class="nav-btn"
+                aria-expanded="false" aria-controls="main-nav-list" hidden>
+            <span aria-hidden="true">☰</span> Menu
+        </button>
+        <ul class="nav-list" id="main-nav-list">
+            <li class="nav-item js-has-submenu">
+                <!-- Nav Link -->
+                <a href="#" class="nav-link dropdown">
+                    <span class="ja-text" lang="ja">「とびら」の紹介</span>
+                    <span class="nav-translation" lang="en">Introduction of <i>TOBIRA</i></span>
+                </a>
+                <!-- arrow btn -->
+                <button type="button" class="nav-btn js-button" 
+                        aria-label="Submenu of Series Lineup" 
+                        aria-expanded="false" 
+                        aria-controls="series-lineup-submenu">
+                    <!-- arrow -->
+                    <span aria-hidden="true">↓</span>
+                </button>
+                
+                <!-- Submenu Content -->
+                <ul id="series-lineup-submenu" class="dropdown-menu" hidden>
+                    <li><a href="#"> 
+                        <span lang="ja">シリーズラインナップ</span>
+                        <span class="nav-translation" lang="en">Series Lineup</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">紹介動画</span>
+                        <span class="nav-translation" lang="en">Promotion Video</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">目次・サンプルページ</span>
+                        <span class="nav-translation" lang="en">Contents, Sample Pages</span></a></li>
+                    <li><a href="#">
+                        <span lang="ja">サンプル教材</span>
+                        <span class="nav-translation" lang="en">Sample Materials</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">サンプルスケジュール</span>
+                        <span class="nav-translation" lang="en">Sample Schedule</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">電子書籍について</span>
+                        <span class="nav-translation" lang="en">e-Book</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">よくあるご質問</span>
+                        <span class="nav-translation" lang="en">FAQ</span>
+                    </a></li>
+                </ul>
+            </li>
+
+            <li class="nav-item js-has-submenu">
+                <!-- Nav Link -->
+                <a href="#" class="nav-link dropdown">
+                    <span class="ja-text" lang="ja">教材 I</span>
+                    <span class="nav-translation" lang="en">Learning materials (Vol.1)</span>
+                </a>
+                <!-- arrow btn -->
+                <button type="button" class="nav-btn js-button" 
+                        aria-label="Learning materials (Vol.1) submenu" 
+                        aria-expanded="false" 
+                        aria-controls="learning-materials-vol-1-submenu">
+                    <!-- arrow -->
+                    <span aria-hidden="true">↓</span>
+                </button>
+                
+                <!-- Submenu Content -->
+                <ul id="learning-materials-vol-1-submenu" class="dropdown-menu" hidden>
+                    <li><a href="#"> 
+                        <span>Grammar in Depth (vol. 1)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">音声教材 I</span>
+                        <span class="nav-translation" lang="en">Audio learning materials (vol. 1)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">反転授業用動画 I</span>
+                        <span class="nav-translation" lang="en">Instructional video (vol. 1)</span></a></li>
+                    <li><a href="#">
+                        <span lang="ja">発音モジュール</span>
+                        <span class="nav-translation" lang="en">Pronunciation Module</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">文法・単語・漢字の索引 I</span>
+                        <span class="nav-translation" lang="en">Grammar / Vocabulary / Kanji Indexes (vol. 1)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">本冊の解答 I</span>
+                        <span class="nav-translation" lang="en">Answer keys (vol. 1)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">誤植：訂正とお詫び</span>
+                        <span class="nav-translation" lang="en">Errata</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span>TOBIRA I：Self-Study</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">TOBIRA I：会話導入ビデオ</span>
+                        <span class="nav-translation" lang="en">TOBIRA I：Dialogue Video [Conversation]</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">TOBIRA I：単語練習ビデオ</span>
+                        <span class="nav-translation" lang="en">TOBIRA I：Vocabulary Practice Video</span>
+                    </a></li>
+                </ul>
+            </li>
+
+            <li class="nav-item js-has-submenu">
+                <!-- Nav Link -->
+                <a href="#" class="nav-link dropdown">
+                    <span class="ja-text" lang="ja">教材 II</span>
+                    <span class="nav-translation" lang="en">Learning materials (Vol.2)</span>
+                </a>
+                <!-- arrow btn -->
+                <button type="button" class="nav-btn js-button" 
+                        aria-label="Learning materials (Vol.2) submenu" 
+                        aria-expanded="false" 
+                        aria-controls="learning-materials-vol-2-submenu">
+                    <!-- arrow -->
+                    <span aria-hidden="true">↓</span>
+                </button>
+                
+                <!-- Submenu Content -->
+                <ul id="learning-materials-vol-2-submenu" class="dropdown-menu" hidden>
+                    <li><a href="#"> 
+                        <span>Grammar in Depth (vol. 2)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">音声教材 II</span>
+                        <span class="nav-translation" lang="en">Audio learning materials (vol. 2)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">反転授業用動画 II</span>
+                        <span class="nav-translation" lang="en">Instructional video (vol. 2)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">シャドーイング用スクリプト</span>
+                        <span class="nav-translation" lang="en">Script for shadowing</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">文法・単語・漢字の索引 II</span>
+                        <span class="nav-translation" lang="en">Grammar / Vocabulary / Kanji Indexes (vol. 2)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">本冊の解答 II</span>
+                        <span class="nav-translation" lang="en">Answer keys (vol. 2)</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">誤植：訂正とお詫び</span>
+                        <span class="nav-translation" lang="en">Errors: Corrections and Apologies</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span>TOBIRA II：Self-Study</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">TOBIRA II：会話導入ビデオ</span>
+                        <span class="nav-translation" lang="en">TOBIRA II：Dialogue Video [Conversation]</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">TOBIRA II：単語練習ビデオ</span>
+                        <span class="nav-translation" lang="en">TOBIRA II：Vocabulary Practice Video</span>
+                    </a></li>
+                </ul>
+            </li>
+
+            <li class="nav-item js-has-submenu">
+                <!-- Nav Link -->
+                <a href="#" class="nav-link dropdown">
+                    <span class="ja-text" lang="ja">リンク集</span>
+                    <span class="nav-translation" lang="en">Links</span>
+                </a>
+                <!-- arrow btn -->
+                <button type="button" class="nav-btn js-button" 
+                        aria-label="Links Submenu" 
+                        aria-expanded="false" 
+                        aria-controls="links-submenu">
+                    <!-- arrow -->
+                    <span aria-hidden="true">↓</span>
+                </button>
+                
+                <!-- Submenu Content -->
+                <ul id="links-submenu" class="dropdown-menu" hidden>
+                    <li><a href="#"> 
+                        <span lang="ja">『初級とびら１』に出てくるウェブサイト</span>
+                        <span class="nav-translation" lang="en">Online Resources Introduced in Tobira1</span>
+                    </a></li>
+                    <li><a href="#">
+                        <span lang="ja">『初級とびら２』に出てくるウェブサイト</span>
+                        <span class="nav-translation" lang="en">Online Resources Introduced in Tobira2</span>
+                    </a></li>
+                </ul>
+            </li>
+
+            <li class="nav-item js-has-submenu">
+                <!-- Nav Link -->
+                <a href="#" class="nav-link dropdown">
+                    <span class="ja-text" lang="ja">各課まとめ</span>
+                    <span class="nav-translation" lang="en">Materials by lesson</span>
+                </a>
+                <!-- arrow btn -->
+                <button type="button" class="nav-btn js-button" 
+                        aria-label="Materials by lesson Submenu" 
+                        aria-expanded="false" 
+                        aria-controls="materials-by-lesson-submenu">
+                    <!-- arrow -->
+                    <span aria-hidden="true">↓</span>
+                </button>
+                
+                <!-- Submenu Content -->
+                <ul id="materials-by-lesson-submenu" class="dropdown-menu" hidden>
+                    <li><a href="#"> 
+                        <span>Lesson 1</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span>Lesson 2</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span>Lesson 3</span>
+                    </a></li>
+                </ul>
+            </li>
+
+            <li class="nav-item js-has-submenu">
+                <!-- Nav Link -->
+                <a href="#" class="nav-link dropdown">
+                    <span class="ja-text" lang="ja">教師エリア</span>
+                    <span class="nav-translation" lang="en">Instructor resources</span>
+                </a>
+                <!-- arrow btn -->
+                <button type="button" class="nav-btn js-button" 
+                        aria-label="Instructor resources Submenu" 
+                        aria-expanded="false" 
+                        aria-controls="instructor-resources-submenu">
+                    <!-- arrow -->
+                    <span aria-hidden="true">↓</span>
+                </button>
+                
+                <!-- Submenu Content -->
+                <ul id="instructor-resources-submenu" class="dropdown-menu" hidden>
+                    <li><a href="#"> 
+                        <span lang="ja">「会話」の英訳</span>
+                        <span class="nav-translation" lang="en">"Conversation" English translation</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span lang="ja">「読みましょう」の英訳</span>
+                        <span class="nav-translation" lang="en">"Reading" English translation</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span lang="ja">「漢字練習」の解答</span>
+                        <span class="nav-translation" lang="en">"Kanji practice" Answer Key</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span lang="ja">「読みましょう」の解答</span>
+                        <span class="nav-translation" lang="en">"Reading" Answer Key</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span lang="ja">「聞きましょう」の解答と音声スクリプト</span>
+                        <span class="nav-translation" lang="en">"Listening" Answer Key &Audio Script</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span lang="ja">ワークブックの解答</span>
+                        <span class="nav-translation" lang="en">Workbook Answer Key</span>
+                    </a></li>
+                    <li><a href="#"> 
+                        <span lang="ja">よくあるご質問</span>
+                        <span class="nav-translation" lang="en">FAQ</span>
+                    </a></li>
+                </ul>
+            </li>
+        </ul>
+
+
+    </nav>
+</header>
+<script src="js/script.js"></script>
+</body>
+</html>
